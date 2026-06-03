@@ -3,7 +3,7 @@
 An end-to-end machine learning and data analytics application designed to predict real-time customer churn risk. This project features a robust **Random Forest Classification** model trained on the classic IBM Telco dataset and served via an interactive, production-ready **Streamlit** dashboard.
 
 ## 🔗 Live Application
-👉 [Click here to view the Live Interactive Dashboard](YOUR_STREAMLIT_CLOUD_LINK_HERE)
+👉 [Click here to view the Live Interactive Dashboard](https://customerchurnprediction-dxhwnsp9vg8v2sajsdgg4e.streamlit.app/)
 
 ---
 
