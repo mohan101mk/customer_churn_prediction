@@ -92,7 +92,7 @@ The class_weight='balanced' parameter automatically adjusts class weights invers
 
 #### 1. Clone the Repository
 
-bash git clone https://github.com/yourusername/customer-churn-prediction.git cd customer-churn-prediction 
+bash git clone https://github.com/mohan101mk/customer-churn-prediction.git cd customer-churn-prediction 
 
 #### 2. Install Dependencies
 
